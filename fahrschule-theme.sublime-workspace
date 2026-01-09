@@ -1,0 +1,526 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"backgro",
+				"background-color"
+			],
+			[
+				"NULL",
+				"is_null()"
+			],
+			[
+				"back",
+				"background-color"
+			],
+			[
+				"border-bot",
+				"border-bottom-right-radius"
+			],
+			[
+				"thouog",
+				"thought-carousel-content"
+			],
+			[
+				"user",
+				"user-setting-menu"
+			],
+			[
+				"delete",
+				"delete-message"
+			],
+			[
+				"pro",
+				"profileDocumentId"
+			],
+			[
+				"generate",
+				"generateRandomString"
+			],
+			[
+				"evnet",
+				"eventID"
+			],
+			[
+				"pm-m",
+				"pm-messages"
+			],
+			[
+				"noti",
+				"notification"
+			],
+			[
+				"sess",
+				"session_start()"
+			],
+			[
+				"i",
+				"input"
+			]
+		]
+	},
+	"buffers":
+	[
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"package",
+				"Package Control: Install Package"
+			],
+			[
+				"install",
+				"Install Package Control"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/G/rahmengeben_templates/Fahrschule/Themes/rg-fahrschule"
+	],
+	"file_history":
+	[
+		"/G/rahmengeben_templates/PHYSIO/Template/assets/customizer/social-repeater.js",
+		"/G/rahmengeben_templates/PHYSIO/Template/assets/fontawesome/css/all.min.css",
+		"/G/rahmengeben_templates/PHYSIO/Template/index.php",
+		"/G/rahmengeben_templates/PHYSIO/Template/footer.php",
+		"/C/Users/joerg/AppData/Local/Temp/fz3temp-2/wp-config.php",
+		"/C/Users/joerg/AppData/Local/Temp/fz3temp-2/wp-config 2.php",
+		"/G/rahmengeben_templates/PHYSIO/Template/.htaccess",
+		"/G/rahmengeben_templates/PHYSIO/Template/functions.php",
+		"/G/rahmengeben_templates/PHYSIO/Template/style.css",
+		"/G/rahmengeben_templates/PHYSIO/Template/404.php",
+		"/G/rahmengeben_templates/PHYSIO/Template/archive.php",
+		"/C/Users/joerg/Desktop/functions_save.php",
+		"/C/Users/joerg/Desktop/footer_Save.php",
+		"/G/rahmengeben_templates/PHYSIO/Template/assets/customizer/social-repeater.css",
+		"/G/rahmengeben_templates/PHYSIO/Template/page.php",
+		"/G/rahmengeben_templates/PHYSIO/Template/single-service.php",
+		"/G/rahmengeben_templates/PHYSIO/Template/front-page.php",
+		"/G/rahmengeben_templates/PHYSIO/Template/blocks/hero-block.php",
+		"/G/rahmengeben_templates/PHYSIO/Template/assets/fonts/poppins.css",
+		"/G/rahmengeben_templates/PHYSIO/Template/assets/fonts/montserrat.css",
+		"/G/rahmengeben_templates/PHYSIO/Template/assets/fonts/lato.css",
+		"/G/rahmengeben_templates/PHYSIO/Template/assets/fonts/raleway.css",
+		"/G/rahmengeben_templates/PHYSIO/Template/assets/fonts/playfair-display.css",
+		"/G/rahmengeben_templates/PHYSIO/Template/assets/fonts/figtree.css",
+		"/G/rahmengeben_templates/PHYSIO/Template/assets/fonts/inter.css",
+		"/G/rahmengeben_templates/PHYSIO/Template/assets/fonts/open-sans.css",
+		"/G/rahmengeben_templates/PHYSIO/Template/assets/fonts/source-sans-pro.css",
+		"/G/rahmengeben_templates/PHYSIO/Template/assets/fonts/outfit.css",
+		"/G/rahmengeben_templates/PHYSIO/Template/inc/shortcodes.php",
+		"/G/rahmengeben_templates/PHYSIO/Template/front-page-static.php",
+		"/G/rahmengeben_templates/PHYSIO/Template/archive-service.php",
+		"/G/rahmengeben_templates/PHYSIO/Template/inc/block-patterns.php",
+		"/G/meeplemates_neu/community/edit_profile.php",
+		"/G/meeplemates_neu/etc/styles/main.css",
+		"/G/meeplemates_neu/inc/post/post-modal.php",
+		"/G/meeplemates_neu/inc/functions/getCoordinates.php",
+		"/G/meeplemates_neu/community/feed/index.php",
+		"/G/meeplemates_neu/inc/post/post.js",
+		"/G/meeplemates_neu/etc/styles/modal.css",
+		"/C/Users/joerg/AppData/Local/Temp/fz3temp-2/style.css",
+		"/C/Users/joerg/Desktop/Bewerbung/link-solid-full.svg",
+		"/G/meeplemates_neu/admin/cord.php",
+		"/G/meeplemates_neu/inc/config.php",
+		"/G/meeplemates_neu/community/registrieren/index.php",
+		"/G/meeplemates_neu/community/registrieren/register.php",
+		"/C/Users/joerg/Desktop/Bewerbung/location-dot-solid-full.svg",
+		"/C/Users/joerg/Desktop/Bewerbung/phone-solid-full.svg",
+		"/C/Users/joerg/Desktop/Bewerbung/envelope-solid-full.svg",
+		"/C/Users/joerg/Desktop/Bewerbung/baby-carriage-solid-full.svg",
+		"/C/Users/joerg/Desktop/Bewerbung/wordpress-brands-solid-full.svg",
+		"/C/Users/joerg/Desktop/Bewerbung/html5-brands-solid-full.svg",
+		"/C/Users/joerg/Desktop/Bewerbung/css3-brands-solid-full.svg",
+		"/C/Users/joerg/Desktop/Bewerbung/js-brands-solid-full.svg",
+		"/C/Users/joerg/Desktop/Bewerbung/image-solid-full.svg",
+		"/C/Users/joerg/Desktop/Bewerbung/timeline-solid-full.svg",
+		"/G/rahmengeben/Werbung/postcard/iconmonstr-check-mark-9.svg",
+		"/C/Users/joerg/Desktop/Bewerbung/magnifying-glass-solid-full.svg",
+		"/C/Users/joerg/Desktop/Bewerbung/chart-simple-solid-full.svg",
+		"/C/Users/joerg/Desktop/Bewerbung/square-git-brands-solid-full.svg",
+		"/C/Users/joerg/Desktop/Bewerbung/php-brands-solid-full.svg",
+		"/C/Users/joerg/Desktop/Bewerbung/film-solid-full.svg",
+		"/C/Users/joerg/Desktop/Bewerbung/map-solid-full.svg",
+		"/G/meeplemates_neu/community/upload.php",
+		"/G/meeplemates_neu/inc/api/process-import.php",
+		"/G/meeplemates_neu/inc/functions/createOrFindBoardGame.php",
+		"/G/meeplemates_neu/community/boardgames.php",
+		"/G/meeplemates_neu/inc/api/create_game_and_add.php",
+		"/G/meeplemates_neu/inc/functions/makeStrapiApiCall.php",
+		"/G/meeplemates_neu/user/index.php",
+		"/G/meeplemates_neu/inc/functions/getMatchScore.php",
+		"/G/meeplemates_neu/cord.php",
+		"/G/meeplemates_neu/inc/api/search_games.php",
+		"/G/Meply_Tools/change_statge/change.py",
+		"/G/meeplemates_neu/inc/api/deleteConversation.php",
+		"/G/meeplemates_neu/inc/api/deleteMessage.php",
+		"/C/Users/joerg/Downloads/collection.csv",
+		"/G/meeplemates_neu/inc/functions/assignGameToUser.php",
+		"/G/meeplemates_neu/inc/api/add_game_to_profile.php",
+		"/C/Users/joerg/Downloads/collection-full.csv",
+		"/G/meeplemates_neu/inc/functions/createBoardGame.php",
+		"/G/meeplemates_neu/inc/api/upload-handler.php",
+		"/G/meeplemates_neu/inc/functions.php",
+		"/G/meeplemates_neu/inc/functions/getSecureUploadPath.php",
+		"/G/meeplemates_neu/inc/api/parse-csv-preview.php",
+		"/G/Meeplemates_wiki_scrapper/boardgames_2024-01-01_to_2024-12-31.json",
+		"/G/Meeplemates_wiki_scrapper/switch_local.js",
+		"/G/Meeplemates_wiki_scrapper/wikidata_boardgame_scraper.py",
+		"/G/Meeplemates_wiki_scrapper/strapi_boardgame_importer.py",
+		"/G/Meeplemates_wiki_scrapper/boardgames_2020-01-01_to_2020-01-31.json",
+		"/G/Meeplemates_wiki_scrapper/boardgames_2025-01-01_to_2025-01-31.json",
+		"/G/Meeplemates_wiki_scrapper/orchestrator.py",
+		"/G/meeplemates_neu/inc/functions/getMyInviteCodes.php",
+		"/G/Meeplemates_wiki_scrapper/boardgames_wikidata.json",
+		"/G/meeplemates_neu/etc/scripts/likeit.js",
+		"/G/meeplemates_neu/community/events/index.php",
+		"/G/meeplemates_neu/inc/functions/render_nearby_events_html.php",
+		"/G/meeplemates_neu/inc/api/thread.php",
+		"/G/meeplemates_neu/inc/functions/is_logged_in_explizit.php",
+		"/G/meeplemates_neu/events/index.php",
+		"/G/meeplemates_neu/dashboard/index.php",
+		"/G/meeplemates_neu/etc/scripts/report-post.js",
+		"/G/meeplemates_neu/inc/functions/renderPosts.php",
+		"/G/meeplemates_neu/admin/_SAVE/feed/renderPosts.php",
+		"/G/meeplemates_neu/inc/footer.php",
+		"/G/meeplemates_neu/mitspieler/index.php",
+		"/G/meeplemates_neu/etc/scripts/leaflet-markercluster.js",
+		"/G/meeplemates_neu/map/index.php",
+		"/G/meeplemates_neu/inc/header_data.php",
+		"/G/meeplemates_neu/community/locations/index.php",
+		"/G/meeplemates_neu/etc/styles/leaflet-markercluster.css",
+		"/G/meeplemates_neu/admin/zip_map.html",
+		"/G/meeplemates_neu/etc/styles/shrink.css",
+		"/G/Meeplemates_wiki_scrapper/test_wikidata.py",
+		"/G/meeplemates_neu/index.php",
+		"/G/meeplemates_neu/etc/styles/leaflet.css",
+		"/G/meeplemates_neu/etc/scripts/leaflet.js",
+		"/G/meeplemates_neu/inc/functions/renderMeetingCard.php",
+		"/G/meeplemates_neu/inc/api/getMeetingsByZip.php",
+		"/G/meeplemates_neu/etc/scripts/notify.js",
+		"/G/meeplemates_neu/etc/scripts/notifications.js",
+		"/G/meeplemates_neu/community/messages/index.php",
+		"/G/meeplemates_neu/IDEAS_FEEDBACK",
+		"/G/meeplemates_neu/inc/functions/get_nearby_events_data.php",
+		"/G/meeplemates_neu/community/mitspieler/index.php",
+		"/G/meeplemates_neu/inc/functions/getMeetingsByZip.php",
+		"/G/meeplemates_neu/community/reset-password/index.php",
+		"/G/meeplemates_neu/inc/api/getMeetings.php",
+		"/G/meeplemates_neu/etc/scripts/create-meeting.js"
+	],
+	"find":
+	{
+		"height": 31.0
+	},
+	"find_in_files":
+	{
+		"height": 647.0,
+		"where_history":
+		[
+			"G:\\rahmengeben_templates\\PHYSIO\\Template,<project filters>",
+			"G:\\meeplemates_neu,<project filters>",
+			"G:\\meeplemates_neu\\admin,G:\\meeplemates_neu,<project filters>",
+			"G:\\meeplemates_neu,<project filters>",
+			"G:\\meeplemates_neu\\admin,<project filters>",
+			"G:\\meeplemates_neu,<project filters>",
+			"G:\\meeplemates_neu\\etc\\scripts,<project filters>",
+			"G:\\meeplemates_neu,<project filters>",
+			"G:\\Meeplemates\\Website,<project filters>"
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"footer",
+			"physio_social_media",
+			"Social Media",
+			"blog-grid",
+			"page-heade",
+			"all.min.css",
+			"webfonts",
+			"customize_register'",
+			"18n",
+			"fonts/",
+			"fonts/outfit/",
+			"fonts/",
+			"/figtree-medium.woff2 ",
+			"figtree",
+			"container",
+			"form",
+			"h1",
+			"direkt",
+			"wp-block-list",
+			"nav-cta",
+			"page-header",
+			"interessiert an ",
+			"service-card",
+			"Icon (Emoji oder HTML):",
+			"Icon (Emoji oder HTML):\n",
+			"border-left",
+			"Navigation",
+			"wp-block-group hero-section",
+			"hero",
+			"hero-sec",
+			"team",
+			"tooBigFi",
+			"length",
+			"Diese Bilder sind zu ",
+			"postImage",
+			"id=\"postImage\"",
+			"input",
+			"postalCod",
+			"getCoordinates",
+			"coords",
+			"getSharedHighlyRatedGames",
+			"Gemeinsame Bewertungen",
+			"curUserId",
+			"match",
+			"Erscheinungsdatum: ",
+			"createBoardGame",
+			"isPublicDataset",
+			"false",
+			"gameSearch",
+			"createBoardGame",
+			"submitMa",
+			"overall-va",
+			"standal",
+			"async",
+			"dungeon",
+			"minute",
+			"csvUploadForm",
+			"add-to-collection",
+			"addToCollection",
+			"bgg_id",
+			"jwt",
+			"function",
+			"rating",
+			"php",
+			"series",
+			"de-",
+			"en-",
+			"en",
+			"pale",
+			"developers",
+			"developer",
+			"Paleo",
+			"paleo",
+			"key",
+			"name",
+			"einem Meeple",
+			"documentId",
+			"likeit",
+			"data-documentid",
+			"documentid",
+			"NaN",
+			"nan",
+			"likeit",
+			"feedElSty",
+			"fetch",
+			"Fetch finished l",
+			"bitte einloggen",
+			"red",
+			"jwt",
+			"Benutzerkoto löschen",
+			"background:#fff; padding:1rem; border-radius:8px; max-w",
+			"all.min.css",
+			"markercluster.css",
+			"marker-icon-2x.png",
+			"css",
+			"saleDescription",
+			"postModal cta-button",
+			"Sichtbarkeit",
+			"sichtbarkeit",
+			"header",
+			"color-lay",
+			"meeplemates.de\\/wp-admin",
+			"https://",
+			"js",
+			"leaflet",
+			"unpkg",
+			"get_or_create_person",
+			"game_data",
+			"title",
+			"designer_ids",
+			"publisher",
+			"titel",
+			"title",
+			"titel",
+			"#map",
+			"top",
+			"notification",
+			"notific",
+			"erfolgre",
+			"Erfolgreich Angemeldet",
+			"Erfolgreich%20Angemeldet",
+			"Erfolgreich",
+			"hero",
+			"loog",
+			"*/\n",
+			"Deine Events",
+			"Die Anzeige gemeinsamer Spiele",
+			"Die Anzeige gemeinsamer Spiele ist nicht möglich.\n"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+			"fonts/open-sans/",
+			"fonts/figtree/",
+			"fonts/inter/",
+			"fonts/lato/",
+			"fonts/montserrat/",
+			"fonts/open-sans/",
+			"fonts/outfit/",
+			"fonts/source-sans/",
+			"fonts/poppins/",
+			"fonts/playfair/",
+			"fonts/playfair",
+			"",
+			"MYSURNAME",
+			"MYNAME",
+			"location_id",
+			" STRAPI_API_BASE . '/",
+			" STRAPI_API_BASE . \"/"
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 31.0
+	},
+	"input":
+	{
+		"height": 221.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.SFTP":
+	{
+		"height": 509.0,
+		"history":
+		[
+		]
+	},
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "",
+	"project": "fahrschule-theme.sublime-project",
+	"replace":
+	{
+		"height": 58.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 323.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 592.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 362.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
