@@ -6,7 +6,7 @@
  * Categories: rg-fahrschule
  */
 ?>
-<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"backgroundColor":"background-light","layout":{"type":"constrained"}} -->
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"backgroundColor":"background-light","layout":{"type":"constrained","contentSize":"1200px"}} -->
 <div class="wp-block-group alignfull has-background-light-background-color has-background" style="padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)"><!-- wp:columns {"verticalAlignment":"center","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"55%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:55%"><!-- wp:heading {"level":1,"style":{"typography":{"fontSize":"3rem","fontWeight":"700"}}} -->
@@ -46,23 +46,15 @@
 <p class="has-small-font-size" style="margin-bottom:var(--wp--preset--spacing--40)">Fülle das Formular aus und wir melden uns innerhalb von 24 Stunden bei dir!</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:html -->
-<form class="contact-form rg-quick-form" style="display: flex; flex-direction: column; gap: 1rem;">
-    <input type="text" name="name" placeholder="Dein Name *" required style="padding: 0.875rem; border: 2px solid #E5E7EB; border-radius: 8px; font-size: 1rem;">
-    <input type="email" name="email" placeholder="Deine E-Mail *" required style="padding: 0.875rem; border: 2px solid #E5E7EB; border-radius: 8px; font-size: 1rem;">
-    <input type="tel" name="phone" placeholder="Deine Telefonnummer" style="padding: 0.875rem; border: 2px solid #E5E7EB; border-radius: 8px; font-size: 1rem;">
-    <select name="course" style="padding: 0.875rem; border: 2px solid #E5E7EB; border-radius: 8px; font-size: 1rem;">
-        <option value="">Führerscheinklasse wählen</option>
-        <option value="B">B - PKW</option>
-        <option value="A">A - Motorrad</option>
-        <option value="A2">A2 - Motorrad (ab 18)</option>
-        <option value="BE">BE - PKW mit Anhänger</option>
-    </select>
-    <button type="submit" style="padding: 1rem; background: #F97316; color: white; border: none; border-radius: 8px; font-weight: 600; font-size: 1rem; cursor: pointer;">
-        Jetzt Beratung anfragen
-    </button>
-</form>
-<!-- /wp:html --></div>
+<!-- wp:paragraph {"align":"center","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|30","right":"var:preset|spacing|30"}},"border":{"radius":"12px","width":"2px","style":"dashed"}},"borderColor":"primary","backgroundColor":"background-light"} -->
+<p class="has-text-align-center has-primary-border-color has-background-light-background-color has-background has-border-color" style="border-style:dashed;border-width:2px;border-radius:12px;padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--30)"><strong>📝 Formular hier einfügen</strong><br><br>Bitte füge hier deinen Contact Form 7, WPForms oder Gravity Forms Shortcode ein.<br><br>Beispiel:<br>[contact-form-7 id="123"]</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"secondary","width":100,"style":{"border":{"radius":"8px"}}} -->
+<div class="wp-block-button has-custom-width wp-block-button__width-100"><a class="wp-block-button__link has-secondary-background-color has-background wp-element-button" href="#kontakt" style="border-radius:8px">Alternativ: Direkt kontaktieren</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
